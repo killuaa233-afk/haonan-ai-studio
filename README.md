@@ -42,3 +42,46 @@ To build an AI-native business where specialized AI agents work together as a di
 - AI-powered Business Operations
 
 *This repository currently serves as the public project overview. Development progress and implementation details will be added as the project evolves.*# haonan-ai-studio
+---
+
+## Public Profiles
+
+- GitHub: https://github.com/killuaa233-afk
+- Chinese X Account: [https://x.com/jerrychen0awi]
+- English X Account: [https://x.com/Niconiconi8fa]
+
+## Current Development Progress
+
+The project is currently in the active building and testing stage.
+
+Current focus areas:
+
+- Testing working AI bot prototypes.
+- Exploring specialized AI agent workflows.
+- Developing bilingual content research and production processes.
+- Experimenting with AI-powered market intelligence.
+- Exploring future integration with international business workflows.
+
+## Development Roadmap
+
+**Phase 1 — Foundation**
+- Establish the project structure.
+- Define specialized AI agent responsibilities.
+- Test initial bot workflows.
+
+**Phase 2 — Multi-Agent Collaboration**
+- Connect research and content workflows.
+- Improve task coordination.
+- Test automated reporting and information processing.
+
+**Phase 3 — Business Automation**
+- Explore AI-assisted market research.
+- Develop international business workflows.
+- Evaluate practical commercial applications.
+
+## Project Principles
+
+- Build real applications, not just demos.
+- Focus on practical automation.
+- Be transparent about development progress.
+- Continuously test and improve AI agent capabilities.
